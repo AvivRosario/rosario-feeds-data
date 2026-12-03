@@ -13,7 +13,7 @@
 - municipal_links_sample.csv: 449 rows, 95 KB
 - municipal_report.csv: 38 rows, 11 KB
 - municipal_sources_status.csv: 21 rows, 4 KB
-- news_headlines.csv: 117 rows, 39 KB
+- news_headlines.csv: 117 rows, 38 KB
 - obudget_contracts_large.csv: 6131 rows, 2137 KB
 - obudget_probe.csv: 1 rows, 0 KB
 - planning_updates.csv: 240 rows, 160 KB
