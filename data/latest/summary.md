@@ -7,8 +7,8 @@
 - municipal_award_candidates.csv: 0 rows, 0 KB
 - municipal_coverage.csv: 38 rows, 1 KB
 - municipal_debug_links.csv: 24145 rows, 6632 KB
-- municipal_decisions.csv: 93 rows, 461 KB
-- municipal_documents.csv: 349 rows, 121 KB
+- municipal_decisions.csv: 94 rows, 466 KB
+- municipal_documents.csv: 439 rows, 154 KB
 - municipal_energy.csv: 12 rows, 4 KB
 - municipal_links_sample.csv: 390 rows, 112 KB
 - municipal_report.csv: 38 rows, 21 KB
@@ -73,7 +73,7 @@ private statistics omitted
 | בית שמש (local) | כיסוי חלקי – לבדיקה | 23 | 0 | 2026-12-10 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישיבות מועצה 22, סרוקים ל-OCR 3) · coverage: na |
 | בני ברק (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-12-01 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: סרוקים ל-OCR 1) · coverage: navigation_incomple |
 | בת ים (local) | כיסוי חלקי – לבדיקה | 23 | 0 | 2026-12-09 | 1 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישנים 9, לא פרוטוקול 9, ישיבות מועצה 2, סרוקים  |
-| גבעתיים (local) | כיסוי חלקי – לבדיקה | 17 | 2 | 2026-12-09 | 2 פרוטוקולים חדשים נותחו, 2 החלטות (דולגו: ישנים 10, לא פרוטוקול 1, ישיבות מועצה 2, סרוקים |
+| גבעתיים (local) | כיסוי חלקי – לבדיקה | 17 | 3 | 2026-12-09 | 2 פרוטוקולים חדשים נותחו, 2 החלטות (דולגו: ישנים 10, לא פרוטוקול 1, ישיבות מועצה 2, סרוקים |
 | הוד השרון (local) | כיסוי חלקי – לבדיקה | 2 | 0 | 2026-12-08 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישיבות מועצה 2, סרוקים ל-OCR 7) · coverage: nav |
 | החברה הכלכלית רמת גן (local) | כיסוי חלקי – לבדיקה | 0 | 0 |  | הפרוטוקול האחרון: ללא תאריך · coverage: no_dated_document,undated_documents · deferred_rou |
 | הרצליה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-11-17 | הפרוטוקול האחרון: 2026-11-17 · coverage: navigation_incomplete · deferred_routes=7 · contr |
