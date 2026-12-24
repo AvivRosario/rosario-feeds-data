@@ -1,22 +1,22 @@
 # Rosario feeds – 2026-12-24T19:52+00:00
 
 - gnews_hits.csv: 102 rows, 44 KB
-- govco_awards.csv: 259 rows, 172 KB · עודכן 2026-12-24
-- insolvency_corp_cases.csv: 23 rows, 4 KB · עודכן 2026-12-24
+- govco_awards.csv: 261 rows, 176 KB · עודכן 2026-12-24
+- insolvency_corp_cases.csv: 24 rows, 4 KB · עודכן 2026-12-24
 - mr_exemptions_large.csv: 10 rows, 3 KB · עודכן 2026-12-24
-- municipal_award_candidates.csv: 0 rows, 0 KB · עודכן 2026-12-24
-- municipal_coverage.csv: 38 rows, 1 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 8 שורות, פורסמו 38)
+- municipal_award_candidates.csv: 3 rows, 15 KB · עודכן 2026-12-24
+- municipal_coverage.csv: 38 rows, 1 KB · עודכן 2026-12-24
 - municipal_debug_links.csv: 27878 rows, 7729 KB
-- municipal_decisions.csv: 78 rows, 276 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 2 שורות, פורסמו 78)
-- municipal_documents.csv: 427 rows, 151 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 28 שורות, פורסמו 427)
-- municipal_energy.csv: 0 rows, 0 KB · עודכן 2026-12-24
-- municipal_links_sample.csv: 379 rows, 91 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 147 שורות, פורסמו 379)
-- municipal_report.csv: 38 rows, 18 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 8 שורות, פורסמו 38)
-- municipal_sources_status.csv: 276 rows, 50 KB · נשמר הקובץ הקודם מ-2026-12-17 (בבנייה הזו 44 שורות, פורסמו 276)
-- news_headlines.csv: 117 rows, 27 KB · עודכן 2026-12-24
+- municipal_decisions.csv: 75 rows, 327 KB · עודכן 2026-12-24
+- municipal_documents.csv: 345 rows, 119 KB · עודכן 2026-12-24
+- municipal_energy.csv: 5 rows, 1 KB · עודכן 2026-12-24
+- municipal_links_sample.csv: 331 rows, 96 KB · עודכן 2026-12-24
+- municipal_report.csv: 38 rows, 19 KB · עודכן 2026-12-24
+- municipal_sources_status.csv: 316 rows, 55 KB · עודכן 2026-12-24
+- news_headlines.csv: 114 rows, 26 KB · עודכן 2026-12-24
 - obudget_contracts_large.csv: 6127 rows, 2136 KB · עודכן 2026-12-24
 - obudget_probe.csv: 1 rows, 0 KB · עודכן 2026-12-24
-- planning_updates.csv: 244 rows, 162 KB · עודכן 2026-12-24
+- planning_updates.csv: 244 rows, 163 KB · עודכן 2026-12-24
 - registrar_changes_90d_all.csv: 1243 rows, 254 KB · עודכן 2026-12-24
 - registrar_charges_7d.csv: 361 rows, 73 KB · עודכן 2026-12-24
 - registrar_charges_90d_frequent.csv: 66 rows, 8 KB · עודכן 2026-12-24
@@ -54,19 +54,65 @@ private statistics omitted
 
 ## דוח רשויות (municipal_report)
 
-תקינות: 2 מתוך 8 · חסומות: 1 · בלי דף פרוטוקולים: 2
+תקינות: 2 מתוך 38 · חסומות: 3 · בלי דף פרוטוקולים: 4
 
 | רשות | מצב | נקראו | החלטות | פרוטוקול אחרון | הערה |
 |---|---|---|---|---|---|
 | הרשות לפיתוח ירושלים (cloud) | תקין – אין חדש | 0 | 0 | 2026-11-01 | הפרוטוקול האחרון: 2026-11-01 · coverage: observed_no_known_gap · deferred_routes=0 |
 | חיפה (cloud) | תקין – אין חדש | 0 | 0 | 2026-11-29 | הפרוטוקול האחרון: 2026-11-29 · coverage: observed_no_known_gap · deferred_routes=0 |
 | אחוזות החוף (cloud) | לא נמצא דף פרוטוקולים | 0 | 0 |  | הדפים נטענו אבל אין בהם מסמכים של ועדת מכרזים – לבדוק כתובת/להוסיף auto · coverage: no_dat |
+| באר שבע (local) | לא נמצא דף פרוטוקולים | 0 | 0 |  | הדפים נטענו אבל אין בהם מסמכים של ועדת מכרזים – לבדוק כתובת/להוסיף auto · coverage: access |
+| רמת השרון (local) | לא נמצא דף פרוטוקולים | 0 | 0 |  | הדפים נטענו אבל אין בהם מסמכים של ועדת מכרזים – לבדוק כתובת/להוסיף auto · coverage: naviga |
 | תל אביב-יפו (cloud) | לא נמצא דף פרוטוקולים | 0 | 0 |  | הדפים נטענו אבל אין בהם מסמכים של ועדת מכרזים – לבדוק כתובת/להוסיף auto · coverage: naviga |
 | אשקלון (cloud) | חסום | 0 | 0 |  | האתר מחזיר דף חסימה (דף ריק) – להעביר לסריקה מהמחשב (local) · coverage: navigation_incompl |
+| ירושלים (local) | חסום | 0 | 0 |  | האתר מחזיר דף חסימה (דף ריק) · coverage: navigation_incomplete,access_or_processing_errors |
+| רמת גן (local) | חסום | 0 | 0 |  | האתר מחזיר דף חסימה (עיריית רמת גן) · coverage: navigation_incomplete,access_or_processing |
+| אילת (local) | כיסוי חלקי – לבדיקה | 2 | 0 | 2026-01-13 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישנים 1, סרוקים ל-OCR 14) · coverage: navigatio |
+| אשדוד (local) | כיסוי חלקי – לבדיקה | 19 | 23 | 2026-11-22 | 14 פרוטוקולים חדשים נותחו, 23 החלטות (דולגו: ישנים 3, סרוקים ל-OCR 8) · coverage: navigati |
+| בית שמש (local) | כיסוי חלקי – לבדיקה | 1 | 0 | 2026-12-22 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: לא פרוטוקול 1, סרוקים ל-OCR 2) · coverage: navi |
+| בני ברק (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-12-01 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: סרוקים ל-OCR 1) · coverage: navigation_incomple |
+| בת ים (local) | כיסוי חלקי – לבדיקה | 14 | 5 | 2026-08-02 | 4 פרוטוקולים חדשים נותחו, 5 החלטות (דולגו: ישנים 1, לא פרוטוקול 4, ישיבות מועצה 3, סרוקים  |
+| גבעתיים (local) | כיסוי חלקי – לבדיקה | 24 | 0 | 2026-11-10 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישיבות מועצה 18, סרוקים ל-OCR 7) · coverage: pe |
+| הוד השרון (local) | כיסוי חלקי – לבדיקה | 1 | 0 | 2026-11-19 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: סרוקים ל-OCR 6) · coverage: navigation_incomple |
+| החברה הכלכלית רמת גן (local) | כיסוי חלקי – לבדיקה | 0 | 0 |  | הפרוטוקול האחרון: ללא תאריך · coverage: no_dated_document,undated_documents · deferred_rou |
+| הרצליה (local) | כיסוי חלקי – לבדיקה | 14 | 16 | 2026-12-16 | 8 פרוטוקולים חדשים נותחו, 16 החלטות (דולגו: ישנים 2, סרוקים ל-OCR 14) · coverage: navigati |
+| חדרה (local) | כיסוי חלקי – לבדיקה | 13 | 4 | 2026-08-25 | 3 פרוטוקולים חדשים נותחו, 4 החלטות (דולגו: ישנים 1, לא פרוטוקול 2, ישיבות מועצה 2, סרוקים  |
+| חולון (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-12-14 | הפרוטוקול האחרון: 2026-12-14 · coverage: undated_documents · deferred_routes=0 |
+| יבנה (local) | כיסוי חלקי – לבדיקה | 6 | 2 | 2026-12-22 | 1 פרוטוקולים חדשים נותחו, 2 החלטות (דולגו: ישנים 5, סרוקים ל-OCR 2) · coverage: navigation |
+| כפר סבא (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-08-06 | הפרוטוקול האחרון: 2026-08-06 · coverage: navigation_incomplete,stale_suspect,undated_docum |
+| לוד (local) | כיסוי חלקי – לבדיקה | 15 | 9 | 2026-12-21 | 5 פרוטוקולים חדשים נותחו, 9 החלטות (דולגו: ישנים 6, ישיבות מועצה 2, סרוקים ל-OCR 8) · cove |
 | מודיעין-מכבים-רעות (cloud) | כיסוי חלקי – לבדיקה | 1 | 0 | 2026-05-26 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישנים 1) · coverage: stale_suspect,undated_docu |
+| נהריה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2025-08-27 | 0 פרוטוקולים חדשים נותחו, 0 החלטות · coverage: navigation_incomplete,access_or_processing_ |
+| נס ציונה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-12-15 | 0 פרוטוקולים חדשים נותחו, 0 החלטות · coverage: navigation_incomplete,access_or_processing_ |
+| נצרת (local) | כיסוי חלקי – לבדיקה | 19 | 0 |  | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: לא פרוטוקול 11, סרוקים ל-OCR 8) · coverage: nav |
+| נתניה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-10-21 | הפרוטוקול האחרון: 2026-10-21 · coverage: navigation_incomplete,access_or_processing_errors |
+| עכו (local) | כיסוי חלקי – לבדיקה | 9 | 0 | 2026-10-13 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישנים 8, סרוקים ל-OCR 5) · coverage: navigation |
+| עפולה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-12-23 | 0 פרוטוקולים חדשים נותחו, 0 החלטות · coverage: navigation_incomplete,access_or_processing_ |
 | פתח תקווה (cloud) | כיסוי חלקי – לבדיקה | 17 | 2 | 2026-12-17 | 2 פרוטוקולים חדשים נותחו, 2 החלטות (דולגו: ישנים 15) · coverage: access_or_processing_erro |
+| קריית גת (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2025-11-16 | הפרוטוקול האחרון: 2025-11-16 · coverage: navigation_incomplete,access_or_processing_errors |
+| ראש העין (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-05-19 | 0 פרוטוקולים חדשים נותחו, 0 החלטות · coverage: navigation_incomplete,access_or_processing_ |
+| ראשון לציון (local) | כיסוי חלקי – לבדיקה | 24 | 0 | 2026-10-28 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: ישנים 22, לא פרוטוקול 2, סרוקים ל-OCR 1) · cove |
 | רהט (cloud) | כיסוי חלקי – לבדיקה | 1 | 0 | 2026-12-22 | 0 פרוטוקולים חדשים נותחו, 0 החלטות (דולגו: לא פרוטוקול 1) · coverage: access_or_processing |
+| רחובות (local) | כיסוי חלקי – לבדיקה | 16 | 7 | 2026-12-21 | 10 פרוטוקולים חדשים נותחו, 7 החלטות (דולגו: ישנים 3, סרוקים ל-OCR 3) · coverage: navigatio |
+| רמלה (local) | כיסוי חלקי – לבדיקה | 6 | 7 | 2026-12-20 | 6 פרוטוקולים חדשים נותחו, 7 החלטות (דולגו: סרוקים ל-OCR 1) · coverage: navigation_incomple |
+| רעננה (local) | כיסוי חלקי – לבדיקה | 0 | 0 | 2026-11-23 | 0 פרוטוקולים חדשים נותחו, 0 החלטות · coverage: navigation_incomplete,access_or_processing_ |
+
+## מקורות ארציים מהמחשב (local)
+
+- דוחות ההתקשרויות של gov.il ומכרזיה: חוסמים גישה אוטומטית (403) גם מחיבור ביתי – לא מופעלים.
+- **התקשרויות ממשלתיות גדולות (המפתח התקציבי – next.obudget.org)** – תקין: {'table': 'contract_spending', 'obudget_contracts_large': 6127, 'pagination': {'pages': 7, 'rows': 6127, 'total': 6195, 'duplicates': 68, 'complete': True, 'at_cap': False, 'order': 'md5(row)'}, 'columns_seen': {'contract_spending': 38}}
+
+(עודכן 2026-12-24 23:31)
+
+## אתרים מהמחשב (local_sites)
+
+- **מכרזים וזכיות – חברת החשמל, נתיבי ישראל, מקורות** – תקין: govco_awards 261 (iec 179, iroads 32, mekorot 50, iroads new 5)
+- **funder וכותרות דה מרקר** – תקין: news_headlines 114 (funder 40, themarker 74)
+- **חדלות פירעון – תאגידים** – תקין: insolvency_corp_cases 24
+- **מידע תכנוני (Xplan)** – תקין: planning_updates 244 (reused: complete read 2026-12-24T17:22 UTC, run 51633610531)
+
+(עודכן 2026-12-24 23:33)
 
 ## energy
-- municipal_energy.csv: 0 rows (no energy items found)
+- municipal_energy.csv: 5 rows {'link': 5}
 - obudget_contracts_large.csv: energy=yes 8 of 6127
